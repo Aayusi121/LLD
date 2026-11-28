@@ -90,7 +90,11 @@ public  class BuilderDesignPatterns{
           marks.add(90);
           marks.add(80);
 
-          User user = new User.UserBuilder("Aayusi").setAddress("Bangalore").setRollNumber(1).setMarks(marks).build();
+          User user = new User.UserBuilder("Aayusi")
+                  .setAddress("Bangalore")
+                     .setRollNumber(1)
+                         .setMarks(marks)
+                               .build();
 
           System.out.println(user);
 
