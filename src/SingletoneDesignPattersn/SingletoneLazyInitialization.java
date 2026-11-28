@@ -1,4 +1,4 @@
-//object wil be created when request comes for the first time and for the second tme it will be using the same object
+package SingletoneDesignPattersn;//object wil be created when request comes for the first time and for the second tme it will be using the same object
 
 public class SingletoneLazyInitialization {
 

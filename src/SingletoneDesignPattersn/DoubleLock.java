@@ -1,3 +1,5 @@
+package SingletoneDesignPattersn;
+
 /*
 Two important benefits of the volatile keyword:
 
@@ -41,7 +43,7 @@ public class DoubleLock {
         return instance;
     }
 
-    // 4. Main method
+    // 4. SingletoneDesignPattersn.Main method
     public static void main(String[] args) {
 
         DoubleLock obj1 = DoubleLock.getInstance();
@@ -55,4 +57,5 @@ public class DoubleLock {
         System.out.println(obj1 == obj3);
     }
 }
+
 

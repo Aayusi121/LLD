@@ -1,4 +1,4 @@
-//Eager Initialization
+package SingletoneDesignPattersn;//Eager Initialization
 
 //object be created at the  time of class loading
 

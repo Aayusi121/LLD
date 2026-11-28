@@ -1,3 +1,5 @@
+package SingletoneDesignPattersn;
+
 //It is strong protection against Enum serialization aur reflection-related problems
 public enum SingletonEnum {
 
@@ -9,7 +11,7 @@ public enum SingletonEnum {
         System.out.println("Hello");
     }
 
-    // Main method
+    // SingletoneDesignPattersn.Main method
     public static void main(String[] args) {
 
         SingletonEnum obj1 = SingletonEnum.INSTANCE;

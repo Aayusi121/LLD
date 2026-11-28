@@ -1,3 +1,5 @@
+package SingletoneDesignPattersn;
+
 //it prevents creating multiple objects
 public class SingletonSynchronized {
 
@@ -21,7 +23,7 @@ public class SingletonSynchronized {
         return instance;
     }
 
-    // 4. Main method
+    // 4. SingletoneDesignPattersn.Main method
     public static void main(String[] args) {
 
         SingletonSynchronized obj1 = SingletonSynchronized.getInstance();
