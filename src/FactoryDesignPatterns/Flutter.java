@@ -25,14 +25,7 @@ public class Flutter
 
     public UIFactory getUiFactory(SupportedPlatforms platform) {
 
-        if (platform == SupportedPlatforms.ANDROID) {
-            return new AndroidUIFactory();
-        } else if (platform == SupportedPlatforms.IOS) {
-            return new IosUIFactory();
-        } else if (platform == SupportedPlatforms.WINDOWS) {
-            return new WindowsUiFactory();
-        }
+        return UIFactoryFactory.getUIFactoryForPlatform(platform);
 
-        throw new IllegalArgumentException("Unsupported platform");
     }
 }
